@@ -1,0 +1,1 @@
+/home/stakingsmartcontract/target/wasm32-unknown-unknown/release/itlx_staking_contract.wasm: /home/stakingsmartcontract/src/boosts_helper.rs /home/stakingsmartcontract/src/lib.rs /home/stakingsmartcontract/src/security.rs /home/stakingsmartcontract/target/near/itlx_staking_contract_abi.zst

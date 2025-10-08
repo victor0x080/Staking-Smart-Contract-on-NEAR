@@ -1,0 +1,13 @@
+/home/stakingsmartcontract/target/debug/deps/libsemver-e6f3164bf89e1ca4.rmeta: /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/lib.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/display.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/error.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/eval.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/identifier.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/impls.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/parse.rs
+
+/home/stakingsmartcontract/target/debug/deps/libsemver-e6f3164bf89e1ca4.rlib: /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/lib.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/display.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/error.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/eval.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/identifier.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/impls.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/parse.rs
+
+/home/stakingsmartcontract/target/debug/deps/semver-e6f3164bf89e1ca4.d: /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/lib.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/display.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/error.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/eval.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/identifier.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/impls.rs /root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/parse.rs
+
+/root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/lib.rs:
+/root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/display.rs:
+/root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/error.rs:
+/root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/eval.rs:
+/root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/identifier.rs:
+/root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/impls.rs:
+/root/.cargo/registry/src/index.crates.io-6f17d22bba15001f/semver-1.0.27/src/parse.rs:

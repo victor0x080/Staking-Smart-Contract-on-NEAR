@@ -1,0 +1,29 @@
+[package]
+name = "itlx-staking-contract"
+version = "0.1.0"
+edition = "2021"
+authors = ["ITLX Team"]
+description = "ITLX Token Staking Reward System Smart Contract"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+near-sdk = { version = "5.0.0", features = ["legacy"] }
+serde = { version = "1.0", features = ["derive"] }
+borsh = "1.0"
+schemars = "0.8"
+
+[dev-dependencies]
+near-sdk = "5.0.0"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "z"
+panic = "abort"
+overflow-checks = true
+
+[profile.release.build-override]
+opt-level = 3
+codegen-units = 1
